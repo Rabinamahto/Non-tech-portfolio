@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rabina Kumari | Operations and Leadership</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Custom Style: Light Mode Theme (White Background + Violet Accent) */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8FAFC; /* Light Gray/White Background */
+            color: #1F2937; /* Dark Text */
+        }
+        /* Main Accent: Vibrant Purple/Violet (tailwind violet-600) */
+        .accent-color {
+            color: #7C3AED; /* Accent Color */
+        }
+        .bg-accent {
+            background-color: #7C3AED; /* Accent Color */
+        }
+        /* CTA Button: Gradient Purple (as seen in image) */
+        .cta-gradient {
+            background: linear-gradient(135deg, #A78BFA, #7C3AED);
+            color: #FFFFFF;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+        .cta-gradient:hover {
+            opacity: 0.9;
+            box-shadow: 0 10px 15px rgba(124, 58, 237, 0.4);
+            transform: translateY(-2px);
+        }
+
+        /* NEW Section Title Style (Clean and Bold) */
+        .section-title {
+            font-size: 2.5rem; /* Equivalent to 4xl for a stylish look */
+            font-weight: 900; /* Extra bold */
+            color: #1F2937; /* Dark text for contrast */
+            text-align: center;
+            margin-bottom: 4rem; /* Spacing */
+            letter-spacing: -0.025em; 
+        }
+        
+        /* === NEW STYLISH CARD DESIGN === */
+        .styled-card-accent {
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            background-color: #FFFFFF; 
+            border: 1px solid #E5E7EB; 
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08); /* Deeper initial shadow */
+        }
+        .styled-card-accent:hover {
+            /* Highlight effect */
+            box-shadow: 0 15px 30px rgba(124, 58, 237, 0.25); 
+            transform: translateY(-5px);
+            border-color: #7C3AED; 
+            background-color: #F3F4F6; /* Slight change in background on hover */
+        }
+        
+        /* Sticky Navigation Header */
+        .sticky-nav {
+            position: sticky;
+            top: 0;
+            z-index: 50; 
+            background-color: #FFFFFF;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+        
+        /* Contact Boxes Style */
+        .contact-box {
+            transition: all 0.3s;
+            background-color: #FFFFFF; 
+            border: 2px solid #7C3AED; /* Thick violet border for style */
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1); 
+        }
+        .contact-box:hover {
+            box-shadow: 0 20px 30px rgba(124, 58, 237, 0.25);
+            transform: translateY(-5px); 
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Sticky Navigation Header -->
+    <nav class="sticky-nav">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center max-w-7xl">
+            <div class="text-2xl font-extrabold text-[#7C3AED] tracking-wider">RABINA KUMARI</div>
+            <div class="hidden md:flex space-x-8 font-semibold text-gray-600">
+                <a href="#summary" class="hover:text-[#7C3AED] transition duration-150">Summary</a>
+                <a href="#experience" class="hover:text-[#7C3AED] transition duration-150">Experience</a>
+                <a href="#skills" class="hover:text-[#7C3AED] transition duration-150">Skills</a>
+                <a href="#contact" class="hover:text-[#7C3AED] transition duration-150">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header Section (Hero) -->
+    <header class="bg-[#F8FAFC] py-16 md:py-24">
+        <div class="container mx-auto px-6 max-w-7xl flex flex-col md:flex-row items-center justify-between">
+            
+            <!-- Left: Text and Mission -->
+            <div class="md:w-3/5 text-center md:text-left">
+                <p class="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">Hi, I'm</p>
+                <!-- Name (Purple) -->
+                <h1 class="text-6xl md:text-8xl font-extrabold leading-none accent-color mt-2 mb-6">
+                    Rabina Kumari
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-600 mb-8 font-light">
+                    An **Organizational Leader** and **Community Impact Coordinator**.
+                </p>
+                
+                <!-- CTA Button (Purple Gradient) -->
+             <button onclick="window.open('https://drive.google.com/file/d/1MEgnwtpq0LMh-rHwQEH7erZzg9JFBK0-/view?usp=sharing', '_blank')" class="cta-gradient text-lg font-bold py-3 px-10 rounded-full shadow-lg transition duration-300 transform">
+                  View Profile <i class="fas fa-arrow-right ml-2"></i>
+             </button>
+
+
+
+            </div>
+
+            <!-- Right: Profile Image -->
+            <div class="md:w-2/5 mt-12 md:mt-0 flex justify-center md:justify-end">
+    <div class="w-64 h-64 md:w-80 md:h-80 bg-gray-200 rounded-full shadow-2xl flex items-center justify-center overflow-hidden border-4 border-gray-300">
+<img src="image-70kb.jpg" alt="Profile Picture" class="object-cover w-full h-full">
+        
+    </div>
+</div>
+        </div>
+    </header>
+
+    <!-- Summary Section (Centered and styled) -->
+    <section id="summary" class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-5xl text-center">
+            <h2 class="section-title">My Summary</h2> 
+            <p class="text-xl text-gray-700 leading-relaxed max-w-3xl mx-auto">
+                An **organized and proactive individual** with experience in mentoring, guiding groups, and volunteer activities. Highly skilled in communication, problem-solving, and fostering a **positive environment**. Seeking a non-technical role where I can effectively contribute my strong organizational and leadership skills to make a significant impact.
+            </p>
+        </div>
+    </section>
+
+    <!-- Experience/Initiatives Section (Stylish Cards) -->
+    <section id="experience" class="py-20 bg-[#F8FAFC]">
+        <div class="container mx-auto px-6 max-w-4xl text-center"> 
+            <h2 class="section-title">My Experience</h2>
+
+            <div class="grid md:grid-cols-1 gap-10">
+                
+                <!-- Experience 1: Discipline Coordinator (DISCO) -->
+                <!-- Applied NEW stylish-card-accent class -->
+                <div class="styled-card-accent p-8 rounded-xl text-left">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <!-- Icon made slightly larger and bolder -->
+                        <i class="fas fa-bullhorn text-5xl accent-color"></i>
+                        <div>
+                            <h3 class="text-2xl font-extrabold text-gray-900">Discipline Coordinator (DISCO)</h3>
+                            <p class="text-md text-gray-500">NavGurukul Organization | 3 Months</p>
+                        </div>
+                    </div>
+                    
+                    <ul class="list-disc ml-6 space-y-3 text-gray-700">
+                        <li class="pl-1">Resolved conflicts and promoted **respectful behavior** among a group of 85 students.</li>
+                        <li class="pl-1">Improved student **engagement, punctuality, and focus** through effective daily routines.</li>
+                        <li class="pl-1">Initiated cleanliness and **organization practices** to create a positive learning environment.</li>
+                    </ul>
+                </div>
+
+                <!-- Experience 2: Volunteering (Waste Management Initiative) -->
+                <!-- Applied NEW stylish-card-accent class -->
+                <div class="styled-card-accent p-8 rounded-xl text-left">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <!-- Icon made slightly larger and bolder -->
+                        <i class="fas fa-recycle text-5xl accent-color"></i>
+                        <div>
+                            <h3 class="text-2xl font-extrabold text-gray-900">Community Volunteering</h3>
+                            <p class="text-md text-gray-500">Waste Management Initiative | 4 Months</p>
+                        </div>
+                    </div>
+                    
+                    <ul class="list-disc ml-6 space-y-3 text-gray-700">
+                        <li class="pl-1">Helped **maintain campus cleanliness** and managed organizational efforts.</li>
+                        <li class="pl-1">**Motivated students** to dispose of waste properly and ensured adherence to standards.</li>
+                        <li class="pl-1">Contributed to logistics to keep the area **clean and organized**.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section (Stylish Cards) -->
+    <section id="skills" class="py-20 bg-white">
+        <div class="container mx-auto px-6 max-w-5xl text-center"> 
+            <h2 class="section-title">Skills & Tools</h2>
+            
+            <div class="flex flex-wrap justify-center gap-6 mb-12">
+                
+                <!-- Soft Skills Card - Applied NEW stylish-card-accent class -->
+                <div class="w-full md:w-1/3 p-6 rounded-xl styled-card-accent">
+                    <h3 class="text-2xl font-bold mb-4 accent-color border-b pb-2 border-violet-100">
+                        <i class="fas fa-brain mr-2"></i> Soft Skills
+                    </h3>
+                    <div class="space-y-3 pt-2 text-left">
+                        <p class="text-gray-700 font-medium flex items-center"><i class="fas fa-star mr-2 text-yellow-500 text-lg"></i> Team Leadership</p>
+                        <p class="text-gray-700 font-medium flex items-center"><i class="fas fa-star mr-2 text-yellow-500 text-lg"></i> Effective Communication</p>
+                        <p class="text-gray-700 font-medium flex items-center"><i class="fas fa-star mr-2 text-yellow-500 text-lg"></i> Conflict Resolution</p>
+                        <p class="text-gray-700 font-medium flex items-center"><i class="fas fa-star mr-2 text-yellow-500 text-lg"></i> Mentoring and Guidance</p>
+                        <p class="text-gray-700 font-medium flex items-center"><i class="fas fa-star mr-2 text-yellow-500 text-lg"></i> Organizational Capacity</p>
+                    </div>
+                </div>
+
+                <!-- Digital Tools Card - Applied NEW stylish-card-accent class -->
+                <div class="w-full md:w-1/3 p-6 rounded-xl styled-card-accent">
+                    <h3 class="text-2xl font-bold mb-4 accent-color border-b pb-2 border-violet-100">
+                        <i class="fas fa-laptop-code mr-2"></i> Tools and Platforms
+                    </h3>
+                    <div class="space-y-3 pt-2 text-left">
+                        <p class="text-gray-700 font-medium flex items-center"><i class="fas fa-cogs mr-2 text-[#7C3AED] text-lg"></i> Google Workspace (Docs, Sheets, Slides)</p>
+                        <p class="text-gray-700 font-medium flex items-center"><i class="fas fa-cogs mr-2 text-[#7C3AED] text-lg"></i> Canva (Design)</p>
+                        <p class="text-gray-700 font-medium flex items-center"><i class="fas fa-cogs mr-2 text-[#7C3AED] text-lg"></i> Figma (Basic Layout)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer / Contact Section -->
+    <footer id="contact" class="bg-[#F8FAFC] py-20"> 
+        <div class="container mx-auto px-6 text-center max-w-4xl">
+            <h3 class="text-5xl font-extrabold mb-4 text-gray-900">Let's Connect!</h3>
+            <p class="text-gray-600 mb-12 text-xl font-light">Ready to contribute my leadership and organizational expertise to your team.</p>
+            
+            <!-- Contact Blocks - Applied 'contact-box' style -->
+            <div class="flex flex-col md:flex-row justify-center gap-8 mb-12">
+                
+                <!-- Email Block -->
+                <div class="p-8 rounded-xl contact-box">
+                    <i class="fas fa-envelope text-5xl accent-color mb-4"></i>
+                    <p class="text-gray-700 text-lg font-medium">Email Address</p>
+                    <a href="mailto:rabina24@navgurukul.org" class="text-gray-900 hover:text-[#7C3AED] text-xl font-semibold transition duration-200">
+                        rabina24@navgurukul.org
+                    </a>
+                </div>
+
+                <!-- Phone Block -->
+                <div class="p-8 rounded-xl contact-box">
+                    <i class="fas fa-phone-alt text-5xl accent-color mb-4"></i>
+                    <p class="text-gray-700 text-lg font-medium">Phone Number</p>
+                    <a href="tel:+919430800618" class="text-gray-900 hover:text-[#7C3AED] text-xl font-semibold transition duration-200">
+                        (+91) 9430800618
+                    </a>
+                </div>
+
+            </div>
+            
+            <!-- LinkedIn Link (CTA Gradient button applied here for prominence) -->
+            <a href="https://www.linkedin.com/in/rabina-kumari-92599b338/" target="_blank" class="mt-4 inline-flex items-center text-2xl text-white font-semibold cta-gradient py-3 px-8 rounded-full shadow-lg transition duration-300">
+                <i class="fab fa-linkedin mr-3"></i> Connect on LinkedIn
+            </a>
+
+            <p class="mt-16 text-sm text-gray-500">&copy; 2024 Rabina Kumari | Professional Theme</p>
+        </div>
+    </footer>
+</body>
+</html>
